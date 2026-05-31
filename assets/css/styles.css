@@ -1,0 +1,55 @@
+:root {
+  --sidebar-bg: #1e1e2d;         /* Color de fondo del aside */
+  --sidebar-text: #a1a5b7;       /* Color de texto normal */
+  --sidebar-hover: #ffffff;      /* Color de texto al pasar el mouse */
+  --sidebar-active: #3699ff;     /* Color de acento */
+  --sidebar-width: 200px;        /* Ancho del sidebar */
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: var(--sidebar-width);
+  background-color: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+}
+
+.sidebar-header {
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 1px solid #2b2b40;
+}
+
+.sidebar-nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.sidebar-nav a {
+  display: block;
+  padding: 15px 25px;
+  color: var(--sidebar-text);
+  text-decoration: none;
+  transition: 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.sidebar-nav a:hover {
+  background-color: #151521;
+  color: var(--sidebar-hover);
+  border-left-color: var(--sidebar-active);
+}
+
+.content {
+  flex-grow: 1;
+  padding: 30px;
+  background-color: #f5f8fa;
+}
